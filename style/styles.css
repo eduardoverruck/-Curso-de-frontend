@@ -1,0 +1,13 @@
+h4 {
+    color: darkblue;
+    font-size: 35px;
+    border: 1px solid blue;     
+    padding-bottom: 10px; 
+}
+
+.imagemFundo{
+    width: 700px;
+    height: 400px;
+    
+}
+
